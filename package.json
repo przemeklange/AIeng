@@ -1,0 +1,36 @@
+{
+	"name": "ai-lab",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"typecheck": "tsc",
+		"lint": "biome check .",
+		"test": "vitest run",
+		"ask": "tsx --env-file=.env src/cli.ts"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.25.1",
+			"onFail": "download"
+		}
+	},
+	"packageManager": "pnpm@12.25.1+sha512.a6c677d7034d3d79af136f33db33cd6d4133d73fa565a06bd64a8f096d2537dd87a08d68e18ff377771ff51c18e2ec31be03b44670eb19e241890eae3aed016a",
+	"type": "module",
+	"dependencies": {
+		"@ai-sdk/anthropic": "^4.0.112",
+		"ai": "^7.0.185",
+		"zod": "^4.6.7"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.9",
+		"@types/node": "^26.6.11",
+		"tsx": "^4.23.15",
+		"typescript": "^7.0.2",
+		"vitest": "^5.1.2"
+	}
+}
